@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-23T12:59:00+07:00",
-  "as_of_hm": "12:59",
-  "as_of_th": "อัปเดตล่าสุด 12:59 · ครั้งที่ 8",
-  "as_of_en": "Updated 12:59 · print 8",
-  "revision": 8,
-  "fetched_at": "2026-12-23T14:14:39.516414+07:00",
+  "as_of": "2026-12-23T15:26:00+07:00",
+  "as_of_hm": "15:26",
+  "as_of_th": "อัปเดตล่าสุด 15:26 · ครั้งที่ 11",
+  "as_of_en": "Updated 15:26 · print 11",
+  "revision": 11,
+  "fetched_at": "2026-12-23T21:53:50.326300+07:00",
   "source_label_th": "ราคาทองไทย",
   "source_label_en": "Thai gold",
   "bar": {
     "purity": "96.5%",
-    "buy": 57950.0,
-    "sell": 58150.0,
-    "change": 50.0
+    "buy": 58000.0,
+    "sell": 58200.0,
+    "change": -50.0
   },
   "jewelry": {
     "purity": "96.5%",
-    "buy": 56789.36,
-    "sell": 58950.0,
+    "buy": 56834.84,
+    "sell": 59000.0,
     "change": 0.0
   },
   "unit_th": "บาทละ",
